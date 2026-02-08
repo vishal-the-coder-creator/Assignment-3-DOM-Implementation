@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3: DOM Implementation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="greeting">Hello</h1>
+    </header>
+    <main class="container">
+        <div class="boxes">
+            <div class="box" onclick="fillColor(this, 'red')">Red</div>
+            <div class="box" onclick="fillColor(this, 'blue')">Blue</div>
+            <div class="box" onclick="fillColor(this, 'green')">Green</div>
+            <div class="box" onclick="fillColor(this, 'yellow')">Yellow</div>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="nameInput" placeholder="user's name">
+            <button onclick="greetBtn()" type="button">Greet</button>
+        </div>
+    </main>
+
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
